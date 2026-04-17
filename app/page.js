@@ -23,7 +23,7 @@ const regionalDefaults = {
     coffeeWaste: 72,
     woodWaste: 81,
     logistics: 82,
-    target: '사과·복숭아 농가',
+    target: '포도·복숭아 농가',
   },
   uiseong: {
     label: '의성군',
